@@ -1,0 +1,126 @@
+print('Choose wisely through this game of') 
+print('choices to find')
+print('out whether what characterof chess you play')
+
+king=0
+queen=0
+bishop=0
+knight=0
+rook=0
+pawn=0
+
+print('Pick an option')
+print('1. Read and loved tuesdays with morrie') #knight
+print('2. Probably had a horror movie marathon on friday the 13th') #rook
+print('3. Cried to evermore by taylor swift') #queen
+print('4. Plays football') #king
+print('5. Sleeping is a hobby') #pawn
+print('6. Read a 70 page article on a sleepless night') #bishop
+one = int(input('Enter your answer (1-6): '))
+if one == 1:
+  knight+=5
+  pawn+=2
+  queen+=1
+elif one == 2:
+  rook+=5
+  bishop+=2
+  knight+=1
+elif one == 3:
+  queen+=5
+  rook+=2
+  pawn+=1
+elif one == 4:
+  king+=5
+  knight+=2
+  pawn+=1
+elif one == 5:
+  pawn+=5
+  king+=2
+  bishop+=1
+elif one == 6:
+  bishop+=5
+  queen+=2
+  rook+=1
+else:
+  print('Wrong input')
+
+print('Pick an option')
+print('1. Slow but steady. Humble.') #pawn
+print('2. Think men suffer more than women') #king
+print('3. Would be the elder figure who everyone looks up to') #knight
+print('4. Decisive control freak') #queen
+print('5. Wants/has multiple degrees in different working sectors') #rook
+print('6. Emotional whiplash') #bishop
+two = int(input('Enter your answer (1-6): '))
+if two == 1:
+  pawn+=5
+  knight+=2
+  queen+=1
+elif two == 2:
+  king+=5
+  pawn+=2
+  knight+=1
+elif two == 3:
+  knight+=5
+  queen+=2
+  pawn+=1
+elif two == 4:
+  queen+=5
+  rook+=2
+  bishop+=1
+elif two == 5:
+  rook+=5
+  bishop+=2
+  king+=1
+elif two == 6:
+  bishop+=5
+  king+=2
+  rook+=1
+else:
+  print('Wrong input')
+
+print('Pick an option')
+print('1. Gets all news from reels') #pawn
+print('2. Comes off as a sly bitch in every first interaction') #bishop
+print('3. Made a research paper for personal work') #knight
+print('4. Went to a rage room, stabbed a man, wrote a novel in jail time') #rook
+print('5. Does not aspire for a family') #queen
+print('6. Does stock market') #king
+three = int(input('Enter your answer (1-6): '))
+if three == 1:
+  pawn+=5
+  king+=2
+  bishop+=1
+elif three == 2:
+  bishop+=5
+  knight+=2
+  rook+=1
+elif three == 3:
+  knight+=5
+  rook+=2
+  queen+=1
+elif three == 4:
+  rook+=5
+  queen+=2
+  knight+=1
+elif three == 5:
+  queen+=5
+  bishop+=2
+  pawn+=1
+elif three == 6:
+  king+=2
+  pawn+=1
+  king+=1
+else:
+  print('Wrong input')
+
+print ('King= ', king)
+print ('Queen= ', queen)
+print ('Bishop= ', bishop)
+print ('Knight= ', knight)
+print ('Rook= ', rook)
+print ('Pawn= ', pawn)
+
+pieces = {'king': king, 'queen': queen, 'bishop': bishop, 'knight': knight, 'rook': rook, 'pawn': pawn}
+winning_piece = max(pieces, key=pieces.get)
+print(f"Your house is {winning_piece}!")
