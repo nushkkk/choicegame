@@ -1,6 +1,6 @@
 print('Choose wisely through this game of') 
 print('choices to find')
-print('out whether what characterof chess you play')
+print('out which chess character you play')
 
 king=0
 queen=0
